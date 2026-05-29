@@ -45,8 +45,14 @@ População brasileira em geral.
 
 ## 🎨 Identidade Visual
 
-- **Cores principais:** 
-- **Fontes:** a definir  
+- **Cores principais:**
+  - fundo (60%):bege claro - #FFF8EE
+  - header e footer (30%): verde escuro - #148548
+  - botões etc (10%): verde claro - #DEED9D
+  
+- **Fontes:**
+  - Logo: Relicta
+  - Site: Bahnschrift SemiLight
 - **Logo:** ícone da flor sempre-viva + nome e slogan  
 
 ---
