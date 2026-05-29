@@ -1,6 +1,6 @@
 # 🌱 Sempre-viva
 
-**Empresa em parceria com o Ministério Público de Saúde**  
+**Empresa de Saúde**  
 Promovendo alimentação saudável, prática de esportes e bem-estar para toda a população brasileira.
 
 ---
@@ -45,7 +45,7 @@ População brasileira em geral.
 
 ## 🎨 Identidade Visual
 
-- **Cores principais:** dois tons de verde (escuro e claro) + creme  
+- **Cores principais:** 
 - **Fontes:** a definir  
 - **Logo:** ícone da flor sempre-viva + nome e slogan  
 
