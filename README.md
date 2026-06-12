@@ -83,6 +83,20 @@ População brasileira em geral.
 
 ---
 
+
+## 📱Conceito Mobile First
+
+### Por que escolhemos esse modelo
+Hoje em dia o uso do celular é muito mais comum do que o uso de computadores, então usaremos o modelo mobile first para que o nosso site seja acessado por um maior número de pessoas.
+
+### Como Pretendemos Adaptar o site para celular
+
+
+### Quais cuidados pretendemos tomar
+-  
+
+---
+
 ## 👥 Integrantes
 - Henrique Suhr
 - Maria Eduarda Nascimento dos Santos
